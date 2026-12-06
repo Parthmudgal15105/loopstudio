@@ -32,8 +32,12 @@ enum CalibrationAnalyzer {
 
     static func reference(sampleRate: Double) -> [Float] {
         let count = max(2, Int(sampleRate * 0.005))
-        return (0..<count).map { i in
-            Float(0.8 * (0.5 - 0.5 * cos(2 * .pi * Double(i) / Double(count - 1))) * sin(2 * .pi * 2000 * Double(i) / sampleRate))
+        let denominator = Double(count - 1)
+        return (0..<count).map { (i: Int) -> Float in
+            let x = Double(i)
+            let window: Double = 0.5 - 0.5 * cos(2.0 * Double.pi * x / denominator)
+            let tone: Double = sin(2.0 * Double.pi * 2000.0 * x / sampleRate)
+            return Float(0.8 * window * tone)
         }
     }
 
