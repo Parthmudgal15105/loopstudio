@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in LoopStudio doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. For recording or timing problems, the audio hardware matters a lot, so please include it.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: App
+      options:
+        - Mac app (mac/)
+        - iOS app (ios/)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version and device
+      placeholder: "macOS 15.3 on MacBook Air M2 / iOS 26.1 on iPhone 15"
+    validations:
+      required: true
+  - type: input
+    id: audio
+    attributes:
+      label: Audio setup
+      placeholder: "Built-in mic + AirPods / Focusrite Scarlett 2i2 + wired headphones / USB MIDI keyboard"
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options:
+        - Built from source in Xcode
+        - DMG from GitHub Releases
+        - Homebrew cask
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Choose Guitar as the source
+        2. Press R
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, recordings or logs

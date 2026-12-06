@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Xcode build output and per-user state
+build/
+DerivedData/
+*.xcarchive
+xcuserdata/
+*.ipa
+*.dmg
+build-errors.txt
+
+# Sound banks are downloaded by fetch-sounds.sh (licenses and checksums are tracked in Sounds/)
+**/Sounds/*.sf2
+
+# Generated UI test results
+ios/tests/ui-artifacts/*/
+
+# Web
+node_modules/
+.vercel/
+
+# Signing material and secrets
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*.key
+.env
+.env.*
+!.env.example

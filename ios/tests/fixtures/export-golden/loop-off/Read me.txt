@@ -1,0 +1,9 @@
+Drag the WAV files into Logic or another DAW at the same starting position. Each file begins at zero and has the same duration. WAV files are 32-bit float.
+MIDI layers also include a .mid file with tempo, meter, velocity, sustain, and note timing. Import it onto a software instrument track and choose any instrument. The matching WAV contains the LoopStudio sound and reverb; use one version of that layer in your mix to avoid doubling it.
+Loop playback at export: off (short layers padded with silence). Volume and mute controls are for sketch playback; exported files retain their original levels.
+
+These layers use different sample rates. Make sure your DAW converts them to the project sample rate on import, or they will play at the wrong speed.
+1. Long/Audio: 01 Long-Audio.wav (48 kHz, mono)
+2. Short Audio: 02 Short Audio.wav (44.1 kHz, mono)
+3. MIDI: 03 MIDI.wav (44.1 kHz, mono) and 03 MIDI.mid
+4. Trimmed: 04 Trimmed.wav (32 kHz, mono)

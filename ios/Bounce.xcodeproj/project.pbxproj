@@ -1,0 +1,666 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B0A000000000000000000001 /* Bounce.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000001 /* Bounce.swift */; };
+		B0A000000000000000000002 /* MIDI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000002 /* MIDI.swift */; };
+		B0A000000000000000000003 /* Sounds in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000003 /* Sounds */; };
+		B0A000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000004 /* Assets.xcassets */; };
+		B0A000000000000000000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000A /* Models.swift */; };
+		B0A000000000000000000006 /* MIDIData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000B /* MIDIData.swift */; };
+		B0A000000000000000000007 /* TakeRecovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000C /* TakeRecovery.swift */; };
+		B0A000000000000000000008 /* MusicMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000D /* MusicMath.swift */; };
+		B0A000000000000000000009 /* StemWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000E /* StemWriter.swift */; };
+		B0A00000000000000000000F /* StudioLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000F /* StudioLibrary.swift */; };
+		B0A000000000000000000010 /* StudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000010 /* StudioCapture.swift */; };
+		B0A000000000000000000011 /* StudioPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000011 /* StudioPlayback.swift */; };
+		B0A000000000000000000012 /* StudioExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000012 /* StudioExport.swift */; };
+		B0A000000000000000000013 /* LoopStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000013 /* LoopStudioApp.swift */; };
+		B0A000000000000000000014 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000A /* Models.swift */; };
+		B0A000000000000000000015 /* MIDIData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000B /* MIDIData.swift */; };
+		B0A000000000000000000016 /* TakeRecovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000C /* TakeRecovery.swift */; };
+		B0A000000000000000000017 /* MusicMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000D /* MusicMath.swift */; };
+		B0A000000000000000000018 /* StemWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000000E /* StemWriter.swift */; };
+		B0A000000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000014 /* Assets.xcassets */; };
+		B0A000000000000000000038 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000038 /* PrivacyInfo.xcprivacy */; };
+		B0A00000000000000000001A /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001A /* LibraryStore.swift */; };
+		B0A00000000000000000001B /* LibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001B /* LibraryModel.swift */; };
+		B0A00000000000000000001C /* TakeRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001C /* TakeRecorder.swift */; };
+		B0A00000000000000000001D /* AudioSessionInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001D /* AudioSessionInput.swift */; };
+		B0A00000000000000000001E /* Calibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001E /* Calibration.swift */; };
+		B0A00000000000000000001F /* CalibrationRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000001F /* CalibrationRunner.swift */; };
+		B0A000000000000000000020 /* OverdubAlignment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000020 /* OverdubAlignment.swift */; };
+		B0A000000000000000000021 /* OverdubInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000021 /* OverdubInput.swift */; };
+		B0A000000000000000000022 /* OverdubSelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000022 /* OverdubSelfTest.swift */; };
+		B0A000000000000000000023 /* LayerMix.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000023 /* LayerMix.swift */; };
+		B0A000000000000000000024 /* LayerPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000024 /* LayerPlayer.swift */; };
+		B0A00000000000000000002F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002F /* Theme.swift */; };
+		B0A000000000000000000025 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000025 /* LibraryView.swift */; };
+		B0A000000000000000000026 /* SketchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000026 /* SketchView.swift */; };
+		B0A000000000000000000027 /* TransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000027 /* TransportBar.swift */; };
+		B0A000000000000000000028 /* LayerRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000028 /* LayerRow.swift */; };
+		B0A000000000000000000029 /* LayerDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000029 /* LayerDetailSheet.swift */; };
+		B0A00000000000000000002A /* CalibrationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002A /* CalibrationSheet.swift */; };
+		B0A00000000000000000002B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002B /* SettingsView.swift */; };
+		B0A00000000000000000002C /* WaveformPeaks.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002C /* WaveformPeaks.swift */; };
+		B0A00000000000000000002D /* WaveformCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002D /* WaveformCache.swift */; };
+		B0A00000000000000000002E /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000002E /* WaveformView.swift */; };
+		B0A100000000000000000001 /* UITestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000001 /* UITestSupport.swift */; };
+		B0A100000000000000000002 /* LibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000002 /* LibraryTests.swift */; };
+		B0A100000000000000000003 /* JourneyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000003 /* JourneyTests.swift */; };
+		B0A100000000000000000004 /* LayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000004 /* LayerTests.swift */; };
+		B0A100000000000000000005 /* CalibrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000005 /* CalibrationTests.swift */; };
+		B0A100000000000000000006 /* LayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000006 /* LayoutTests.swift */; };
+		B0A000000000000000000030 /* UITestMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000030 /* UITestMode.swift */; };
+		B0A000000000000000000031 /* InstrumentModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000031 /* InstrumentModel.swift */; };
+		B0A000000000000000000032 /* InstrumentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000032 /* InstrumentEngine.swift */; };
+		B0A000000000000000000037 /* SketchTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000037 /* SketchTransfer.swift */; };
+		B0A000000000000000000039 /* FilesExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000039 /* FilesExporter.swift */; };
+		B0A000000000000000000033 /* InstrumentKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000033 /* InstrumentKeyboardView.swift */; };
+		B0A000000000000000000034 /* UprightPianoKW.sf2 in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000034 /* UprightPianoKW.sf2 */; };
+		B0A000000000000000000035 /* MuseScore_General.sf2 in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000035 /* MuseScore_General.sf2 */; };
+		B0A000000000000000000036 /* MuseScore_General_License.md in Resources */ = {isa = PBXBuildFile; fileRef = B0F000000000000000000036 /* MuseScore_General_License.md */; };
+		B0A100000000000000000008 /* InstrumentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000008 /* InstrumentTests.swift */; };
+		B0A100000000000000000009 /* FilesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F100000000000000000009 /* FilesTests.swift */; };
+B0A00000000000000000003A /* InstrumentRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F00000000000000000003A /* InstrumentRecordingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B0F000000000000000000001 /* Bounce.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bounce.swift; sourceTree = "<group>"; };
+		B0F000000000000000000002 /* MIDI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDI.swift; sourceTree = "<group>"; };
+		B0F000000000000000000003 /* Sounds */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Sounds; sourceTree = "<group>"; };
+		B0F000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0F000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0F000000000000000000006 /* Bounce.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Bounce.entitlements; sourceTree = "<group>"; };
+		B0F000000000000000000007 /* LoopStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoopStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0F00000000000000000000A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B0F00000000000000000000B /* MIDIData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIData.swift; sourceTree = "<group>"; };
+		B0F00000000000000000000C /* TakeRecovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakeRecovery.swift; sourceTree = "<group>"; };
+		B0F00000000000000000000D /* MusicMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicMath.swift; sourceTree = "<group>"; };
+		B0F00000000000000000000E /* StemWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StemWriter.swift; sourceTree = "<group>"; };
+		B0F00000000000000000000F /* StudioLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioLibrary.swift; sourceTree = "<group>"; };
+		B0F000000000000000000010 /* StudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioCapture.swift; sourceTree = "<group>"; };
+		B0F000000000000000000011 /* StudioPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioPlayback.swift; sourceTree = "<group>"; };
+		B0F000000000000000000012 /* StudioExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioExport.swift; sourceTree = "<group>"; };
+		B0F000000000000000000013 /* LoopStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopStudioApp.swift; sourceTree = "<group>"; };
+		B0F000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0F000000000000000000015 /* LoopStudio iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoopStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0F00000000000000000001A /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		B0F00000000000000000001B /* LibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryModel.swift; sourceTree = "<group>"; };
+		B0F00000000000000000001C /* TakeRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakeRecorder.swift; sourceTree = "<group>"; };
+		B0F00000000000000000001D /* AudioSessionInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionInput.swift; sourceTree = "<group>"; };
+		B0F00000000000000000001E /* Calibration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calibration.swift; sourceTree = "<group>"; };
+		B0F00000000000000000001F /* CalibrationRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationRunner.swift; sourceTree = "<group>"; };
+		B0F000000000000000000020 /* OverdubAlignment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverdubAlignment.swift; sourceTree = "<group>"; };
+		B0F000000000000000000021 /* OverdubInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverdubInput.swift; sourceTree = "<group>"; };
+		B0F000000000000000000022 /* OverdubSelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverdubSelfTest.swift; sourceTree = "<group>"; };
+		B0F000000000000000000023 /* LayerMix.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerMix.swift; sourceTree = "<group>"; };
+		B0F000000000000000000024 /* LayerPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerPlayer.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B0F000000000000000000025 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		B0F000000000000000000026 /* SketchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchView.swift; sourceTree = "<group>"; };
+		B0F000000000000000000027 /* TransportBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportBar.swift; sourceTree = "<group>"; };
+		B0F000000000000000000028 /* LayerRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerRow.swift; sourceTree = "<group>"; };
+		B0F000000000000000000029 /* LayerDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerDetailSheet.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002A /* CalibrationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationSheet.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002C /* WaveformPeaks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformPeaks.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002D /* WaveformCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformCache.swift; sourceTree = "<group>"; };
+		B0F00000000000000000002E /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		B0F100000000000000000001 /* UITestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestSupport.swift; sourceTree = "<group>"; };
+		B0F100000000000000000002 /* LibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000003 /* JourneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000004 /* LayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000005 /* CalibrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000006 /* LayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000007 /* LoopStudio iOS UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LoopStudio iOS UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0F000000000000000000030 /* UITestMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestMode.swift; sourceTree = "<group>"; };
+		B0F000000000000000000031 /* InstrumentModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentModel.swift; sourceTree = "<group>"; };
+		B0F000000000000000000032 /* InstrumentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentEngine.swift; sourceTree = "<group>"; };
+		B0F000000000000000000037 /* SketchTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchTransfer.swift; sourceTree = "<group>"; };
+		B0F000000000000000000038 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B0F000000000000000000039 /* FilesExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilesExporter.swift; sourceTree = "<group>"; };
+		B0F000000000000000000033 /* InstrumentKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentKeyboardView.swift; sourceTree = "<group>"; };
+		B0F000000000000000000034 /* UprightPianoKW.sf2 */ = {isa = PBXFileReference; lastKnownFileType = file; name = UprightPianoKW.sf2; path = Sounds/UprightPianoKW.sf2; sourceTree = "<group>"; };
+		B0F000000000000000000035 /* MuseScore_General.sf2 */ = {isa = PBXFileReference; lastKnownFileType = file; name = MuseScore_General.sf2; path = Sounds/MuseScore_General.sf2; sourceTree = "<group>"; };
+		B0F000000000000000000036 /* MuseScore_General_License.md */ = {isa = PBXFileReference; lastKnownFileType = text; name = MuseScore_General_License.md; path = Sounds/MuseScore_General_License.md; sourceTree = "<group>"; };
+		B0F100000000000000000008 /* InstrumentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentTests.swift; sourceTree = "<group>"; };
+		B0F100000000000000000009 /* FilesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilesTests.swift; sourceTree = "<group>"; };
+B0F00000000000000000003A /* InstrumentRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentRecordingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B0B000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0B000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0B100000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B0C000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B0F000000000000000000001 /* Bounce.swift */,
+				B0F000000000000000000002 /* MIDI.swift */,
+				B0C000000000000000000004 /* Shared */,
+				B0C000000000000000000005 /* Mac */,
+				B0C000000000000000000006 /* iOS */,
+				B0C100000000000000000001 /* iOSUITests */,
+				B0F000000000000000000003 /* Sounds */,
+				B0F000000000000000000036 /* MuseScore_General_License.md */,
+				B0F000000000000000000035 /* MuseScore_General.sf2 */,
+				B0F000000000000000000034 /* UprightPianoKW.sf2 */,
+				B0C000000000000000000003 /* AppStore */,
+				B0C000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B0F000000000000000000007 /* LoopStudio.app */,
+				B0F000000000000000000015 /* LoopStudio iOS.app */,
+				B0F100000000000000000007 /* LoopStudio iOS UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000003 /* AppStore */ = {
+			isa = PBXGroup;
+			children = (
+				B0F000000000000000000004 /* Assets.xcassets */,
+				B0F000000000000000000005 /* Info.plist */,
+				B0F000000000000000000006 /* Bounce.entitlements */,
+			);
+			path = AppStore;
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000004 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B0F00000000000000000000A /* Models.swift */,
+				B0F00000000000000000000B /* MIDIData.swift */,
+				B0F00000000000000000000D /* MusicMath.swift */,
+				B0F00000000000000000000E /* StemWriter.swift */,
+				B0F00000000000000000000C /* TakeRecovery.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000005 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				B0F00000000000000000000F /* StudioLibrary.swift */,
+				B0F000000000000000000010 /* StudioCapture.swift */,
+				B0F000000000000000000011 /* StudioPlayback.swift */,
+				B0F000000000000000000012 /* StudioExport.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000006 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B0F000000000000000000013 /* LoopStudioApp.swift */,
+				B0F000000000000000000030 /* UITestMode.swift */,
+				B0F000000000000000000032 /* InstrumentEngine.swift */,
+				B0F000000000000000000037 /* SketchTransfer.swift */,
+				B0F000000000000000000038 /* PrivacyInfo.xcprivacy */,
+				B0F000000000000000000031 /* InstrumentModel.swift */,
+				B0C000000000000000000007 /* UI */,
+				B0F00000000000000000001A /* LibraryStore.swift */,
+				B0F00000000000000000002D /* WaveformCache.swift */,
+				B0F00000000000000000002C /* WaveformPeaks.swift */,
+				B0F00000000000000000001B /* LibraryModel.swift */,
+				B0F00000000000000000001D /* AudioSessionInput.swift */,
+				B0F00000000000000000001C /* TakeRecorder.swift */,
+				B0F00000000000000000001E /* Calibration.swift */,
+				B0F00000000000000000001F /* CalibrationRunner.swift */,
+				B0F000000000000000000020 /* OverdubAlignment.swift */,
+				B0F000000000000000000021 /* OverdubInput.swift */,
+				B0F000000000000000000022 /* OverdubSelfTest.swift */,
+				B0F000000000000000000024 /* LayerPlayer.swift */,
+				B0F000000000000000000023 /* LayerMix.swift */,
+				B0F000000000000000000014 /* Assets.xcassets */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		B0C000000000000000000007 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B0F00000000000000000002F /* Theme.swift */,
+				B0F000000000000000000033 /* InstrumentKeyboardView.swift */,
+				B0F00000000000000000003A /* InstrumentRecordingView.swift */,
+				B0F000000000000000000039 /* FilesExporter.swift */,
+				B0F000000000000000000025 /* LibraryView.swift */,
+				B0F00000000000000000002E /* WaveformView.swift */,
+				B0F000000000000000000026 /* SketchView.swift */,
+				B0F000000000000000000027 /* TransportBar.swift */,
+				B0F000000000000000000028 /* LayerRow.swift */,
+				B0F000000000000000000029 /* LayerDetailSheet.swift */,
+				B0F00000000000000000002A /* CalibrationSheet.swift */,
+				B0F00000000000000000002B /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		B0C100000000000000000001 /* iOSUITests */ = {isa = PBXGroup; children = (
+				B0F100000000000000000001 /* UITestSupport.swift */,
+				B0F100000000000000000002 /* LibraryTests.swift */,
+				B0F100000000000000000003 /* JourneyTests.swift */,
+				B0F100000000000000000004 /* LayerTests.swift */,
+				B0F100000000000000000005 /* CalibrationTests.swift */,
+				B0F100000000000000000006 /* LayoutTests.swift */,
+                B0F100000000000000000008 /* InstrumentTests.swift */,
+                B0F100000000000000000009 /* FilesTests.swift */,
+			); path = iOSUITests; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B0D000000000000000000001 /* Bounce */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0E000000000000000000002 /* Build configuration list for PBXNativeTarget "Bounce" */;
+			buildPhases = (
+				B0B000000000000000000004 /* Check sound libraries */,
+				B0B000000000000000000001 /* Sources */,
+				B0B000000000000000000003 /* Frameworks */,
+				B0B000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Bounce;
+			productName = Bounce;
+			productReference = B0F000000000000000000007 /* LoopStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B0D000000000000000000003 /* LoopStudio iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0E000000000000000000003 /* Build configuration list for PBXNativeTarget "LoopStudio iOS" */;
+			buildPhases = (
+				B0B000000000000000000008 /* Check iOS sound libraries */,
+				B0B000000000000000000006 /* Sources */,
+				B0B000000000000000000005 /* Frameworks */,
+				B0B000000000000000000009 /* iOS Sounds */,
+				B0B000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "LoopStudio iOS";
+			productName = LoopStudio;
+			productReference = B0F000000000000000000015 /* LoopStudio iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B0D100000000000000000001 /* LoopStudio iOS UITests */ = {isa = PBXNativeTarget; buildConfigurationList = B0E100000000000000000001 /* Build configuration list for PBXNativeTarget "LoopStudio iOS UITests" */; buildPhases = (B0B100000000000000000002 /* Sources */, B0B100000000000000000001 /* Frameworks */); buildRules = (); dependencies = (B0D100000000000000000002 /* PBXTargetDependency */); name = "LoopStudio iOS UITests"; productName = "LoopStudio iOS UITests"; productReference = B0F100000000000000000007 /* LoopStudio iOS UITests.xctest */; productType = "com.apple.product-type.bundle.ui-testing"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXContainerItemProxy section */
+		B0D100000000000000000003 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = B0D000000000000000000002 /* Project object */; proxyType = 1; remoteGlobalIDString = B0D000000000000000000003; remoteInfo = "LoopStudio iOS"; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXProject section */
+		B0D000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					B0D000000000000000000001 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					B0D000000000000000000003 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = B0E000000000000000000001 /* Build configuration list for PBXProject "Bounce" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B0C000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B0C000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B0D000000000000000000001 /* Bounce */,
+				B0D000000000000000000003 /* LoopStudio iOS */,
+				B0D100000000000000000001 /* LoopStudio iOS UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+        B0B000000000000000000009 /* iOS Sounds */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = Sounds; dstSubfolderSpec = 7; files = (
+            B0A000000000000000000034 /* UprightPianoKW.sf2 in Resources */,
+            B0A000000000000000000035 /* MuseScore_General.sf2 in Resources */,
+            B0A000000000000000000036 /* MuseScore_General_License.md in Resources */,
+        ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXCopyFilesBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+		B0B000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0A000000000000000000003 /* Sounds in Resources */,
+				B0A000000000000000000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0B000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0A000000000000000000019 /* Assets.xcassets in Resources */,
+				B0A000000000000000000038 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0B100000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				B0A100000000000000000001 /* UITestSupport.swift in Sources */,
+				B0A100000000000000000002 /* LibraryTests.swift in Sources */,
+				B0A100000000000000000003 /* JourneyTests.swift in Sources */,
+				B0A100000000000000000004 /* LayerTests.swift in Sources */,
+				B0A100000000000000000005 /* CalibrationTests.swift in Sources */,
+				B0A100000000000000000006 /* LayoutTests.swift in Sources */,
+                B0A100000000000000000008 /* InstrumentTests.swift in Sources */,
+                B0A100000000000000000009 /* FilesTests.swift in Sources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+        B0B000000000000000000008 /* Check iOS sound libraries */ = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = (); inputFileListPaths = (); inputPaths = (); name = "Check iOS sound libraries"; outputFileListPaths = (); outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "for bank in UprightPianoKW MuseScore_General; do\n  if [ ! -s \"$SRCROOT/Sounds/$bank.sf2\" ]; then\n    echo \"error: Sounds/$bank.sf2 is missing. Run ./fetch-sounds.sh\"\n    exit 1\n  fi\ndone\n"; showEnvVarsInLog = 0; };
+
+		B0B000000000000000000004 /* Check sound libraries */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Sounds/SHA256SUMS",
+				"$(SRCROOT)/Sounds/SalamanderGrandPiano.sf2",
+				"$(SRCROOT)/Sounds/UprightPianoKW.sf2",
+				"$(SRCROOT)/Sounds/MuseScore_General.sf2",
+			);
+			name = "Check sound libraries";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# The SoundFonts are not in Git; ./fetch-sounds.sh downloads and verifies them.\nfor bank in SalamanderGrandPiano UprightPianoKW MuseScore_General; do\n  if [ ! -s \"$SRCROOT/Sounds/$bank.sf2\" ]; then\n    echo \"error: Sounds/$bank.sf2 is missing. Run ./fetch-sounds.sh, then build again.\"\n    exit 1\n  fi\ndone\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B0B000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0A000000000000000000001 /* Bounce.swift in Sources */,
+				B0A000000000000000000012 /* StudioExport.swift in Sources */,
+				B0A000000000000000000011 /* StudioPlayback.swift in Sources */,
+				B0A000000000000000000010 /* StudioCapture.swift in Sources */,
+				B0A00000000000000000000F /* StudioLibrary.swift in Sources */,
+				B0A000000000000000000002 /* MIDI.swift in Sources */,
+				B0A000000000000000000005 /* Models.swift in Sources */,
+				B0A000000000000000000006 /* MIDIData.swift in Sources */,
+				B0A000000000000000000008 /* MusicMath.swift in Sources */,
+				B0A000000000000000000009 /* StemWriter.swift in Sources */,
+				B0A000000000000000000007 /* TakeRecovery.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0B000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0A000000000000000000013 /* LoopStudioApp.swift in Sources */,
+				B0A000000000000000000030 /* UITestMode.swift in Sources */,
+				B0A000000000000000000033 /* InstrumentKeyboardView.swift in Sources */,
+				B0A00000000000000000003A /* InstrumentRecordingView.swift in Sources */,
+				B0A000000000000000000032 /* InstrumentEngine.swift in Sources */,
+				B0A000000000000000000037 /* SketchTransfer.swift in Sources */,
+				B0A000000000000000000039 /* FilesExporter.swift in Sources */,
+				B0A000000000000000000031 /* InstrumentModel.swift in Sources */,
+				B0A00000000000000000002B /* SettingsView.swift in Sources */,
+				B0A00000000000000000002A /* CalibrationSheet.swift in Sources */,
+				B0A000000000000000000029 /* LayerDetailSheet.swift in Sources */,
+				B0A000000000000000000028 /* LayerRow.swift in Sources */,
+				B0A000000000000000000027 /* TransportBar.swift in Sources */,
+				B0A000000000000000000026 /* SketchView.swift in Sources */,
+				B0A00000000000000000002F /* Theme.swift in Sources */,
+				B0A000000000000000000025 /* LibraryView.swift in Sources */,
+				B0A00000000000000000001A /* LibraryStore.swift in Sources */,
+				B0A00000000000000000002E /* WaveformView.swift in Sources */,
+				B0A00000000000000000002D /* WaveformCache.swift in Sources */,
+				B0A00000000000000000002C /* WaveformPeaks.swift in Sources */,
+				B0A00000000000000000001B /* LibraryModel.swift in Sources */,
+				B0A00000000000000000001D /* AudioSessionInput.swift in Sources */,
+				B0A00000000000000000001C /* TakeRecorder.swift in Sources */,
+				B0A00000000000000000001E /* Calibration.swift in Sources */,
+				B0A00000000000000000001F /* CalibrationRunner.swift in Sources */,
+				B0A000000000000000000020 /* OverdubAlignment.swift in Sources */,
+				B0A000000000000000000021 /* OverdubInput.swift in Sources */,
+				B0A000000000000000000022 /* OverdubSelfTest.swift in Sources */,
+				B0A000000000000000000024 /* LayerPlayer.swift in Sources */,
+				B0A000000000000000000023 /* LayerMix.swift in Sources */,
+				B0A000000000000000000014 /* Models.swift in Sources */,
+				B0A000000000000000000015 /* MIDIData.swift in Sources */,
+				B0A000000000000000000017 /* MusicMath.swift in Sources */,
+				B0A000000000000000000018 /* StemWriter.swift in Sources */,
+				B0A000000000000000000016 /* TakeRecovery.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B0D100000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = B0D000000000000000000003 /* LoopStudio iOS */; targetProxy = B0D100000000000000000003 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B0E000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG BOUNCE_PACKAGED_ONLY";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B0E000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = BOUNCE_PACKAGED_ONLY;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		B0E000000000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppStore/Bounce.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AppStore/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce;
+				PRODUCT_NAME = LoopStudio;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B0E000000000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppStore/Bounce.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AppStore/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce;
+				PRODUCT_NAME = LoopStudio;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B0E000000000000000000023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LoopStudio;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "LoopStudio uses your microphone to record guitar and voice parts and to check audio input levels when you choose to use those features. Your recordings are stored on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce;
+				PRODUCT_NAME = LoopStudio;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B0E000000000000000000024 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LoopStudio;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "LoopStudio uses your microphone to record guitar and voice parts and to check audio input levels when you choose to use those features. Your recordings are stored on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce;
+				PRODUCT_NAME = LoopStudio;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B0E100000000000000000011 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = "LoopStudio iOS"; }; name = Debug; };
+		B0E100000000000000000012 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; PRODUCT_BUNDLE_IDENTIFIER = com.parth.bounce.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = "LoopStudio iOS"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B0E000000000000000000001 /* Build configuration list for PBXProject "Bounce" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0E000000000000000000011 /* Debug */,
+				B0E000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0E000000000000000000002 /* Build configuration list for PBXNativeTarget "Bounce" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0E000000000000000000021 /* Debug */,
+				B0E000000000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0E000000000000000000003 /* Build configuration list for PBXNativeTarget "LoopStudio iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0E000000000000000000023 /* Debug */,
+				B0E000000000000000000024 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0E100000000000000000001 /* Build configuration list for PBXNativeTarget "LoopStudio iOS UITests" */ = {isa = XCConfigurationList; buildConfigurations = (B0E100000000000000000011 /* Debug */, B0E100000000000000000012 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+/* End XCConfigurationList section */
+	};
+	rootObject = B0D000000000000000000002 /* Project object */;
+}
