@@ -87,8 +87,12 @@ final class CalibrationRunner {
             }
             recorded.append(contentsOf: chunk.1)
         }
-        let positions = (0..<20).map { index in
-            Int((Double(index) * 0.5 + (Double(startHost) - Double(firstHost)) / Double(AVAudioTime.hostTime(forSeconds: 1))) * inputFormat.sampleRate)
+        let hostTicksPerSecond = Double(AVAudioTime.hostTime(forSeconds: 1))
+        let startOffsetSeconds: Double = (Double(startHost) - Double(firstHost)) / hostTicksPerSecond
+        let sampleRate: Double = inputFormat.sampleRate
+        let positions: [Int] = (0..<20).map { (index: Int) -> Int in
+            let seconds: Double = Double(index) * 0.5 + startOffsetSeconds
+            return Int(seconds * sampleRate)
         }
         let result = CalibrationAnalyzer.analyze(reference: click, scheduledPositions: positions, captured: recorded, sampleRate: inputFormat.sampleRate)
         report["clicks"] = result.clicks.map { ["lagMs": $0.lagMs.isFinite ? $0.lagMs : -1, "snrDb": $0.snrDb.isFinite ? $0.snrDb : -999, "quality": $0.peakQuality] }
